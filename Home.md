@@ -1,4 +1,4 @@
 # Welcome to the InventoryControl wiki!
 
-## menu
-* [データベース構造]
+## 🔗 link
+* [データベース構造]()
